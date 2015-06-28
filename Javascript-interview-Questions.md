@@ -41,3 +41,7 @@
 **Q20) Explain how timers works in JavaScript.?**
 
 **Q21) Give example  of window objects ?**
+
+**Q21) What is the difference between window.onload and onDocumentReady?**
+
+**Q21) What are closures in javascript ?** 
