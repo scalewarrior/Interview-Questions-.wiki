@@ -11,3 +11,5 @@
 **Q5) What is Prototype inheritance?**
 
 **Q6) What's the difference between ===/!== and ==/!=**
+
+**Q7) What's the difference between .call and .apply**
