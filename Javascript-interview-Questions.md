@@ -107,3 +107,7 @@
 **Q43)What will this output ` 3 typeof Number`?**
 
 **Q44) If `var a = 2, b =3` what would be value of `a && b`?**
+
+**Q45) Why is it called a Ternary expression, what does the word "Ternary" indicate?**
+
+**Q46) What is "use strict";? what are the advantages and disadvantages to using it?**
