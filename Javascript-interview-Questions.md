@@ -22,4 +22,6 @@
 
 **Q11) What is Hoisitng in javascript ?** 
 
-**Q12) What's the difference between an "attribute" and a "property"**
+**Q12) What's the difference between an "attribute" and a "property"?**
+
+**Q13) What is Same-origin policy in javascript ?**
