@@ -52,15 +52,21 @@
 
 **Q26) What is nan ? What is type of NaN? how will you check for NaN?**
 
-**Q27) What is** `2+true`
+**Q27) Explain how can you submit a form using JavaScript?**
 
-**Q28) What will this output ?**
+**Q28) How do you convert numbers between different bases in JavaScript?**
+
+**Q29) What is  Method Chaining?**
+
+**Q30) What is** `2+true`
+
+**Q31) What will this output ?**
 
 `console.log(0.1 + 0.2);`
 
 `console.log(0.1 + 0.2 == 0.3);`
 
-**Q28) What will the output of the following be?**
+**Q32) What will the output of the following be?**
 
 `console.log(1 + "2" + "2");`
 
@@ -74,36 +80,30 @@
 
 `console.log( "A" - "B" + 2);`
 
-**Q29) What will be the output when the following code is executed? Explain.**
+**Q33) What will be the output when the following code is executed? Explain.**
 
 `console.log(false == '0')` 
 
 `console.log(false === '0')`
 
-**Q30) Explain how can you submit a form using JavaScript?**
+**Q34) What is** `typeof arguments`  
 
-**Q31) How do you convert numbers between different bases in JavaScript?**
+**Q35) What is value of**  `+'dude'`
 
-**Q32) What is  Method Chaining?**
+**Q36) If you have `var y = 1, x = y = typeof x;` What is the value of x?**
 
-**Q33) What is** `typeof arguments`  
+**Q37) for var `a = (2, 3, 5);` what is the value of a?**
 
-**Q34) What is value of**  `+'dude'`
+**Q38) for var `a = (1, 5 - 1) * 2` what is the value of a?**
 
-**Q35) If you have `var y = 1, x = y = typeof x;` What is the value of x?**
+**Q39) What is the value of `!'bang'`?**
 
-**Q36) for var `a = (2, 3, 5);` what is the value of a?**
+**Q40) What is the value of `parseFloat('12.3.4')`?**
 
-**Q37) for var `a = (1, 5 - 1) * 2` what is the value of a?**
+**Q41) What is the value of `Math.max([2,3,4,5]);`?**
 
-**Q38) What is the value of `!'bang'`?**
+**Q42) What will this output `3 instanceof Number`?**
 
-**Q39) What is the value of `parseFloat('12.3.4')`?**
+**Q43)What will this output ` 3 typeof Number`?**
 
-**Q40) What is the value of `Math.max([2,3,4,5]);`?**
-
-**Q41) What will this output `3 instanceof Number`?**
-
-**Q42)What will this output ` 3 typeof Number`?**
-
-**Q43) If `var a = 2, b =3` what would be value of `a && b`?**
+**Q44) If `var a = 2, b =3` what would be value of `a && b`?**
