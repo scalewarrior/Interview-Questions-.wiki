@@ -111,3 +111,5 @@
 **Q45) Why is it called a Ternary expression, what does the word "Ternary" indicate?**
 
 **Q46) What is "use strict";? what are the advantages and disadvantages to using it?**
+
+**Q47) How to create public,private and static variables in javascript?**
