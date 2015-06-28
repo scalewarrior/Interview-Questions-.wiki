@@ -113,3 +113,5 @@
 **Q46) What is "use strict";? what are the advantages and disadvantages to using it?**
 
 **Q47) How to create public,private and static variables in javascript?**
+
+**Q48) What is the use of history object?**
