@@ -60,7 +60,7 @@
 
 `console.log(0.1 + 0.2 == 0.3);`
 
-**Q28) What will the output of the following be **
+**Q28) What will the output of the following be?**
 
 `console.log(1 + "2" + "2");`
 
