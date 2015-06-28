@@ -10,4 +10,4 @@
 
 **Q5) What is Prototype inheritance?**
 
-
+**Q6) What's the difference between ===/!== and ==/!=**
