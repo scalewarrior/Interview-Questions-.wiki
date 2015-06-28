@@ -21,3 +21,5 @@
 **Q10) What is JSONP? How is it not really AJAX?**
 
 **Q11) What is Hoisitng in javascript ?** 
+
+**Q12) What's the difference between an "attribute" and a "property"**
