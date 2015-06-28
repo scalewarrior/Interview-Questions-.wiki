@@ -49,3 +49,5 @@
 **Q24) Does JavaScript pass parameter by value or by reference?**
 
 **Q25) What is a truthy / Falsy ? What is typeof []?** 
+
+**Q26) What is nan ? What is type of NaN? how will you check for NaN?**
