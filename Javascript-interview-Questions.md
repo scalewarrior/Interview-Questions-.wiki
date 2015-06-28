@@ -42,6 +42,6 @@
 
 **Q21) Give example  of window objects ?**
 
-**Q21) What is the difference between window.onload and onDocumentReady?**
+**Q22) What is the difference between window.onload and onDocumentReady?**
 
-**Q21) What are closures in javascript ?** 
+**Q23) What are closures in javascript ?** 
