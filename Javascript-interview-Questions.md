@@ -31,3 +31,5 @@
 **Q15) What are global variables? How are they declared?**
 
 **Q16) What is BOM?**
+
+**Q17) What is the use of window object?**
