@@ -85,3 +85,5 @@
 **Q31) How do you convert numbers between different bases in JavaScript?**
 
 **Q32) What is  Method Chaining?**
+
+**Q33) What is** `typeof arguments`  
