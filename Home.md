@@ -14,4 +14,4 @@
 
 **Q7) What's the difference between .call and .apply**
 
-**Q8) What is Function.prototype.bind and how will you use it ? **
+**Q8) What is Function.prototype.bind and how will you use it ?**
