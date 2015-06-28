@@ -33,3 +33,5 @@
 **Q16) What is BOM?**
 
 **Q17) What is the use of window object?**
+
+**Q18) What are the different JavaScript data types?** 
