@@ -17,3 +17,7 @@
 **Q8) What is Function.prototype.bind and how will you use it ?**
 
 **Q9) When would you use document.write()?**
+
+**Q10) What is JSONP? How is it not really AJAX?**
+
+**Q11) What is Hoisitng in javascript ?** 
