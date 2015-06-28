@@ -51,3 +51,5 @@
 **Q25) What is a truthy / Falsy ? What is typeof []?** 
 
 **Q26) What is nan ? What is type of NaN? how will you check for NaN?**
+
+**Q26) What is 2+true**
