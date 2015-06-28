@@ -53,3 +53,8 @@
 **Q26) What is nan ? What is type of NaN? how will you check for NaN?**
 
 **Q27) What is 2+true**
+
+**Q28) What will this output ?**
+
+console.log(0.1 + 0.2);
+console.log(0.1 + 0.2 == 0.3);
