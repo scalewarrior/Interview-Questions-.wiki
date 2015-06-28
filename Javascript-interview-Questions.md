@@ -89,3 +89,5 @@
 **Q33) What is** `typeof arguments`  
 
 **Q34) What is value of**  `+'dude'`
+
+**Q35) If you have `var y = 1, x = y = typeof x;` What is the value of x?**
