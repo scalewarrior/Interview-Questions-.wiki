@@ -115,3 +115,5 @@
 **Q47) How to create public,private and static variables in javascript?**
 
 **Q48) What is the use of history object?**
+
+**Q49) What are different ways of creating an object in javascript?**
