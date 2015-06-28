@@ -27,3 +27,5 @@
 **Q13) What is Same-origin policy in javascript ?**
 
 **Q14) What are javascript promises  ?**
+
+**Q15) What are global variables? How are they declared?**
