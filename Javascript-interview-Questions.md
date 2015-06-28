@@ -119,5 +119,4 @@
 **Q49) What are different ways of creating an object in javascript?**
 
 **Q50) What are different ways of creating an Array?Which would you prefer why ?
-
 what are assosiative arrays?**
