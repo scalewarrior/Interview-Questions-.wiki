@@ -26,4 +26,4 @@
 
 **Q13) What is Same-origin policy in javascript ?**
 
-**Q13) What are javascript promises  ?**
+**Q14) What are javascript promises  ?**
