@@ -73,3 +73,13 @@
 `console.log( "A" - "B" + "2");` 
 
 `console.log( "A" - "B" + 2);`
+
+**Q29) What will be the output when the following code is executed? Explain.**
+
+`console.log(false == '0')` 
+
+`console.log(false === '0')`
+
+**Q30) Explain how can you submit a form using JavaScript?**
+
+**Q31) How do you convert numbers between different bases in JavaScript?**
