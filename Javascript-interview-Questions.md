@@ -25,3 +25,5 @@
 **Q12) What's the difference between an "attribute" and a "property"?**
 
 **Q13) What is Same-origin policy in javascript ?**
+
+**Q13) What are javascript promises  ?**
