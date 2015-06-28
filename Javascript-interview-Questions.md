@@ -47,3 +47,5 @@
 **Q23) What are closures in javascript ?** 
 
 **Q24) Does JavaScript pass parameter by value or by reference?**
+
+**Q25) What is a truthy / Falsy ? What is typeof []?** 
