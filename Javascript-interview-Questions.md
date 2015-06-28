@@ -87,3 +87,5 @@
 **Q32) What is  Method Chaining?**
 
 **Q33) What is** `typeof arguments`  
+
+**Q34) What is value of**  `+'dude'`
