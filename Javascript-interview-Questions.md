@@ -45,3 +45,5 @@
 **Q22) What is the difference between window.onload and onDocumentReady?**
 
 **Q23) What are closures in javascript ?** 
+
+**Q24) Does JavaScript pass parameter by value or by reference?**
