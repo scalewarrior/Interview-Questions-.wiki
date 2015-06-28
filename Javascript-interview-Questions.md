@@ -35,3 +35,5 @@
 **Q17) What is the use of window object?**
 
 **Q18) What are the different JavaScript data types?** 
+
+**Q19) What is the difference between a value that is undefined and a value that is null? **
