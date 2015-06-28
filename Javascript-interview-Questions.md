@@ -91,3 +91,19 @@
 **Q34) What is value of**  `+'dude'`
 
 **Q35) If you have `var y = 1, x = y = typeof x;` What is the value of x?**
+
+**Q36) for var a = (2, 3, 5); what is the value of a?**
+
+**Q37) for var a = (1, 5 - 1) * 2 what is the value of a?**
+
+**Q38) What is the value of !'bang'?**
+
+**Q39) What is the value of parseFloat('12.3.4')?**
+
+**Q40) What is the value of Math.max([2,3,4,5]);?**
+
+**Q41) What will this output 3 instanceof Number?**
+
+**Q42)What will this output  3 typeof Number?**
+
+**Q43) If var a = 2, b =3 what would be value of a && b?**
