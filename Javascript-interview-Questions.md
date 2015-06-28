@@ -40,4 +40,4 @@
 
 **Q20) Explain how timers works in JavaScript.?**
 
-**Q20) Give example  of window objects ?**
+**Q21) Give example  of window objects ?**
