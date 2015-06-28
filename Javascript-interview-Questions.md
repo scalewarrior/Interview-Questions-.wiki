@@ -30,4 +30,4 @@
 
 **Q15) What are global variables? How are they declared?**
 
-**Q16) What is BOM? **
+**Q16) What is BOM?**
