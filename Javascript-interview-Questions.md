@@ -83,3 +83,5 @@
 **Q30) Explain how can you submit a form using JavaScript?**
 
 **Q31) How do you convert numbers between different bases in JavaScript?**
+
+**Q32) Method Chaining?**
