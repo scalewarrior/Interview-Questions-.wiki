@@ -16,5 +16,11 @@
 
 **Q8) What are different ways to integrate a CSS into a Web page?**
 
-**Q9) What are the advantages of External Style Sheets?**
+**Q9) What are the advantages and disadvantages of External Style Sheets?**
+
+**Q10) What are the advantages of Embedded style sheets?**
+
+**Q11) are css properties case sensitive?** 
+
+**Q12) Give example of some css properties that will not work for inline elements?**
 
