@@ -58,7 +58,7 @@
 
 **Q29) what is CSS transition?**
 
-**Q30) What is CSS rule at-rule ?**
+**Q30) What is CSS at-rule ?**
 
 **Q31) What are Attribute selectors?**
 
