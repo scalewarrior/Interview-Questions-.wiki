@@ -44,3 +44,4 @@
 
 **22) What are the differences between visibility hidden and display none?**
 
+**23) How is the css box-sizing property used?**
