@@ -62,7 +62,7 @@
 
 **Q31) What are Attribute selectors?**
 
-**Q32) What is parent-child selector?**
+**Q32) What is parent selector?**
 
 **Q33) How will you insert content using css?**
 
