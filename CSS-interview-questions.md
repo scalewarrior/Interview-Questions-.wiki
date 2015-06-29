@@ -38,5 +38,9 @@
 
 **19) What are child selectors?**
 
-**20) What are adjacent sibling Selector in css ?**
+**20) What are adjacent sibling selector in css ?**
+
+**21) What is DOM Reflow?**
+
+**22) What are the differences between visibility hidden and display none?**
 
