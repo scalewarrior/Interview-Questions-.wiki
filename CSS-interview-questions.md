@@ -36,14 +36,14 @@
 
 **Q18) What are pseudo selectors in css?**
 
-**19) What are child selectors?**
+**Q19) What are child selectors?**
 
-**20) What are adjacent sibling selector in css ?**
+**Q20) What are adjacent sibling selector in css ?**
 
-**21) What is DOM Reflow?**
+**Q21) What is DOM Reflow?**
 
-**22) What are the differences between visibility hidden and display none?**
+**Q22) What are the differences between visibility hidden and display none?**
 
-**23) How is the css box-sizing property used?**
+**Q23) How is the css box-sizing property used?**
 
 **Q24) Explain fixed-width,Fluid,adaptive and responsive UI?**
