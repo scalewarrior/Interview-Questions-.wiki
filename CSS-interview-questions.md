@@ -13,3 +13,5 @@
 **Q6) What are Stacking Contexts in CSS?**
 
 **Q7) What is Block Formatting Context?** 
+
+**Q8) What are different ways to integrate a CSS into a Web page?**
