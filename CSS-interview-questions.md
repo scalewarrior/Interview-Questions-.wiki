@@ -24,4 +24,6 @@
 
 **Q12) Give example of some css properties that will not work for inline elements?**
 
-** 13) How absolute, relative, fixed and static position differ?**
+**Q13) How absolute, relative, fixed and static position differ?**
+
+
