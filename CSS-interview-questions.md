@@ -35,3 +35,8 @@
 **Q17) how do you visually hide content (and make it available only for screen readers)?**
 
 **Q18) What are pseudo selectors in css?**
+
+**19) What are child selectors?**
+
+**20) What are Adjacent sibling Selector in css ?**
+
