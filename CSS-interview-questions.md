@@ -28,3 +28,9 @@
 
 **Q14) How can you clear sides of a floating element?**
 
+**Q15) What is the css box model?**
+
+**Q16) How to set rounded borders in css ?**
+
+**Q17) how do you visually hide content (and make it available only for screen readers)?**
+
