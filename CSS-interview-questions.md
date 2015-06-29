@@ -38,5 +38,5 @@
 
 **19) What are child selectors?**
 
-**20) What are Adjacent sibling Selector in css ?**
+**20) What are adjacent sibling Selector in css ?**
 
