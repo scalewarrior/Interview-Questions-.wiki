@@ -6,5 +6,5 @@
 
 **Q3) What's the difference between "resetting" and "normalizing"  In CSS?**
 
-**Q3) What is Float in CSS?**
+**Q4) What is Float in CSS?**
 
