@@ -8,4 +8,8 @@
 
 **Q4) What is Float in CSS?**
 
-**Q5) What is Z indexing in CSS**
+**Q5) What is Z indexing in CSS?**
+
+**Q6) What are Stacking Contexts in CSS?**
+
+**Q7) What is Block Formatting Context? ** 
