@@ -34,3 +34,4 @@
 
 **Q17) how do you visually hide content (and make it available only for screen readers)?**
 
+**Q18) What are pseudo selectors in css?**
