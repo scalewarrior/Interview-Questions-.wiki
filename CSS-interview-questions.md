@@ -2,5 +2,9 @@
 
 **Q1) What are Ids In CSS?**
 
-**Q2) What are Classes In CSS**
+**Q2) What are Classes In CSS?**
+
+**Q3) What's the difference between "resetting" and "normalizing"  In CSS?**
+
+**Q3) What is Float in CSS?**
 
