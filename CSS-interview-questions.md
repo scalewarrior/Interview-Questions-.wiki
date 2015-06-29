@@ -47,3 +47,26 @@
 **Q23) How is the css box-sizing property used?**
 
 **Q24) Explain fixed-width,Fluid,adaptive and responsive UI?**
+
+**Q25) How could you apply css rules specific to a media?**
+
+**Q26)How can you load css resources conditionally?**
+
+**Q27)What is specificity? How do u calculate specificity?**
+
+**Q28)What is shadow DOM?**
+
+**Q29) what is CSS transition?**
+
+**Q30) What is CSS rule at-rule ?**
+
+**Q31) What are Attribute selectors?**
+
+**Q32) What is parent-child selector?**
+
+**Q33) How will you insert content using css?**
+
+**Q34) What is element selector in css?**
+
+
+
