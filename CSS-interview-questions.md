@@ -15,3 +15,6 @@
 **Q7) What is Block Formatting Context?** 
 
 **Q8) What are different ways to integrate a CSS into a Web page?**
+
+**Q9) What are the advantages External Style Sheets?**
+
