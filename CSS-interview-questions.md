@@ -26,4 +26,5 @@
 
 **Q13) How absolute, relative, fixed and static position differ?**
 
+**Q14) How can you clear sides of a floating element?**
 
