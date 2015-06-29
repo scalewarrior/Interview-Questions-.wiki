@@ -68,5 +68,7 @@
 
 **Q34) What is element selector in css?**
 
+**Q35) How would you optimize a website's assets/resources?**
+
 
 
