@@ -12,4 +12,4 @@
 
 **Q6) What are Stacking Contexts in CSS?**
 
-**Q7) What is Block Formatting Context? ** 
+**Q7) What is Block Formatting Context?** 
