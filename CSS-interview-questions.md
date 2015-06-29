@@ -16,5 +16,5 @@
 
 **Q8) What are different ways to integrate a CSS into a Web page?**
 
-**Q9) What are the advantages External Style Sheets?**
+**Q9) What are the advantages of External Style Sheets?**
 
