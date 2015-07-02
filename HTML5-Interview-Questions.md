@@ -4,3 +4,8 @@
 
 **Q2) How to Check Browser Supports web storage?**
  
+**Q3)  What is a canvas in HTML5?**
+
+**Q4)  What is an SVG in HTML5?**
+
+**Q5)  How do you decide what gets cached in HTML5 ?**
