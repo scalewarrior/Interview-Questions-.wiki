@@ -22,3 +22,5 @@
 
 **Q11) What is the difference between HTML and XHTML ?**
 
+**Q12)Describe the difference between <script>, <script async> and <script defer>.?**
+
