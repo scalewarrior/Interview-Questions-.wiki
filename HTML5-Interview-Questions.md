@@ -10,4 +10,4 @@
 
 **Q5)  How do you decide what gets cached in HTML5 ?**
 
-**Q5)  How do you get user position in HTML5 ?**
+**Q6)  How do you get user position in HTML5 ?**
