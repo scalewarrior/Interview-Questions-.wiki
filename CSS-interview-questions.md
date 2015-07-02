@@ -70,6 +70,6 @@
 
 **Q35) How would you optimize a website's assets/resources?**
 
-**Q35) What is the default value of the position property?**
+**Q36) What is the default value of the position property?**
 
 
