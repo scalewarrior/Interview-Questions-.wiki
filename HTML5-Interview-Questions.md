@@ -16,3 +16,9 @@
 
 **Q8) What is the application cache, and what are its benefits?**
 
+**Q9)Can you describe the difference between progressive enhancement and graceful degradation?**
+
+**Q10) What does a doctype do?**
+
+**Q11) What is the difference between HTML and XHTML ?**
+
