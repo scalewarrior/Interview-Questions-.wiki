@@ -72,4 +72,5 @@
 
 **Q36) What is the default value of the position property?**
 
+**Q37) How do you make a list that lists its items with squares?**
 
