@@ -13,3 +13,6 @@
 **Q6)  How do you get user position in HTML5 ?**
 
 **Q7)  How will you create an autocomplete using  HTML5 ?**
+
+**Q7) What is the application cache, and what are its benefits?**
+
