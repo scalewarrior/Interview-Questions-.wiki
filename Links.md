@@ -9,3 +9,5 @@ https://github.com/h5bp/Front-end-Developer-Interview-Questions
 http://www.skilledup.com/articles/html-html5-interview-questions-answers
 
 https://github.com/dypsilon/frontend-dev-bookmarks
+
+https://github.com/ericelliott/essential-javascript-links#essential-javascript-links
