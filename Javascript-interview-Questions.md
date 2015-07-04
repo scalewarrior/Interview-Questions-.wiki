@@ -128,3 +128,9 @@
 **Q53) Is The object returned by the document.getElementsByTagName() method is an array.?**
 
 **Q54) If we wanted to implement a method of tracking every click   that the user made on the site, how would we want to do this?** 
+
+**Q55)Is there any difference between window and document?**
+
+**Q56)Does document.onload and window.onload fire at the same time?**
+
+**Q57)Is attribute similar to property?**
