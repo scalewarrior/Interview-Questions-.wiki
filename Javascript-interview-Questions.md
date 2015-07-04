@@ -124,3 +124,5 @@
 **Q51) The code to obtain a random number between 5 and 9 inclusive is?**
 
 **Q52) can An object literal can be used to create private variables.?**
+
+**Q52) Is The object returned by the document.getElementsByTagName() method is an array.?**
