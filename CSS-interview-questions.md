@@ -74,3 +74,5 @@
 
 **Q37) How do you make a list that lists its items with squares?**
 
+**Q38) Explain some examples of CSS3-specific features which are safe to use cross-browser (including IE6) and how to use them.?”?**
+
