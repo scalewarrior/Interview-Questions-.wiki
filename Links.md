@@ -13,3 +13,5 @@ https://github.com/dypsilon/frontend-dev-bookmarks
 https://github.com/ericelliott/essential-javascript-links#essential-javascript-links
 
 http://davidshariff.com/
+
+http://darcyclarke.me/development/front-end-job-interview-questions/
