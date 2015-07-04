@@ -24,3 +24,5 @@
 
 **Q12)Describe the difference between <script>, <script async> and <script defer>.?**
 
+**Q13) Explain what “Semantic HTML” means.?**
+
