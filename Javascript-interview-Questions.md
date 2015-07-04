@@ -120,3 +120,5 @@
 
 **Q50) What are different ways of creating an Array? Which would you prefer why ?
        What are assosiative arrays?**
+
+**Q51) The code to obtain a random number between 5 and 9 inclusive is?**
