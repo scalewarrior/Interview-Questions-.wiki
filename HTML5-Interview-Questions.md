@@ -22,7 +22,5 @@
 
 **Q11) What is the difference between HTML and XHTML ?**
 
-**Q12)Describe the difference between <script>, <script async> and <script defer>.?**
-
-**Q13) Explain what “Semantic HTML” means.?**
+**Q12) Explain what “Semantic HTML” means.?**
 
