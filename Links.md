@@ -19,3 +19,5 @@ http://darcyclarke.me/development/front-end-job-interview-questions/
 http://thatjsdude.com/interview/dom.html#domReady
 
 https://changelog.com/143/
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop
