@@ -136,3 +136,5 @@
 **Q57)Is attribute similar to property?**
 
 **Q58) What is the best way to create a DOM element? Set innherHTML or use createElement?**
+
+**Q59) Explain the Event Loop/Event Process in JS?**
