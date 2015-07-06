@@ -76,3 +76,4 @@
 
 **Q38) Explain some examples of CSS3-specific features which are safe to use cross-browser (including IE6) and how to use them.?”?**
 
+**Q39) Differences between CSS3 :hover and :focus?**
