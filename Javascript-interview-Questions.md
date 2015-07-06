@@ -138,3 +138,5 @@
 **Q58) What is the best way to create a DOM element? Set innherHTML or use createElement?**
 
 **Q59) Explain the Event Loop/Event Process in JS?**
+
+**Q60)Check if device is in portrait mode?**
