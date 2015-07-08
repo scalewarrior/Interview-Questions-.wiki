@@ -145,3 +145,5 @@
 
 **Q62) `var foo = {n: 1}; var bar = foo; foo.x = foo = {n: 2};` what is foo.x?**
 
+
+
