@@ -140,3 +140,5 @@
 **Q59) Explain the Event Loop/Event Process in JS?**
 
 **Q60)Check if device is in portrait mode?**
+
+**Q61) What is Callback?**
