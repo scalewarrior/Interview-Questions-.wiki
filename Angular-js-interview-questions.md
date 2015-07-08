@@ -1,0 +1,1 @@
+ Handlebars templates uses {{}} and so does angular .. how would you handle a page which has both ng-model bound variables and such templates
