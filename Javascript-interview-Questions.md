@@ -142,3 +142,5 @@
 **Q60)Check if device is in portrait mode?**
 
 **Q61) What is Callback?**
+
+**Q62) when would use float and overflow ?** 
