@@ -24,3 +24,8 @@
 
 **Q12) Explain what “Semantic HTML” means.?**
 
+**Q13) What does a doctype do?**
+
+**Q14) What's the difference between standards mode and quirks mode?**
+
+**Q15) What's the difference between HTML and XHTML?**
